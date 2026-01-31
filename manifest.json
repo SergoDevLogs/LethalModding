@@ -1,0 +1,10 @@
+{
+    "name": "SlimeCampFix",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/SergoDevLogs/LethalModding",
+    "description": "Simple mod that fixes an issue of Slime/Blop enemy 'camping' the exit door.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100",
+        "LobbyCompatibility-1.5.1"
+    ]
+}
